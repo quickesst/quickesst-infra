@@ -9,7 +9,7 @@ resource "helm_release" "cnpg_operator" {
   namespace  = kubernetes_namespace_v1.cnpg_system.metadata[0].name
   repository = "https://cloudnative-pg.github.io/charts"
   chart      = "cloudnative-pg"
-  version    = "0.29.1"
+  version    = "0.29.2"
   wait       = true
 }
 
